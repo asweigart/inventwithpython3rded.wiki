@@ -2,6 +2,7 @@ This page tracks who is working on which tasks for the Malayalam translation, in
 
 Before translating a chapter, mark your name (and the date you started) by the chapter in the table so that others do not start translating it.
 
+To get a github account to edit this page, go to https://github.com/join
 
 {| border="0" cellpadding="1" cellspacing="1" class="article-table article-table-selected" style="width: 500px;"
 |-
